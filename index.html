@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ranndy Castro - Portafolio Profesional</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2e303a",
+                        "secondary": "#8127cf",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#d7f6ff",
+                        "on-secondary-fixed-variant": "#6900b3",
+                        "surface-container": "#ededfa",
+                        "surface-tint": "#104af0",
+                        "surface-container-high": "#e7e7f4",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e2e1ef",
+                        "primary-fixed": "#dde1ff",
+                        "outline-variant": "#c4c5d9",
+                        "tertiary-container": "#00788c",
+                        "tertiary-fixed-dim": "#4cd7f6",
+                        "on-background": "#191b24",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d9d9e6",
+                        "inverse-primary": "#b8c3ff",
+                        "surface-variant": "#e2e1ef",
+                        "on-surface": "#191b24",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f0effd",
+                        "secondary-fixed": "#f0dbff",
+                        "secondary-fixed-dim": "#ddb7ff",
+                        "outline": "#747688",
+                        "on-tertiary-fixed": "#001f26",
+                        "tertiary": "#005e6e",
+                        "on-primary-container": "#efefff",
+                        "primary-container": "#2d5bff",
+                        "secondary-container": "#9c48ea",
+                        "on-primary-fixed": "#001355",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#434656",
+                        "surface-bright": "#fbf8ff",
+                        "surface": "#fbf8ff",
+                        "on-secondary-fixed": "#2c0051",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#004e5c",
+                        "primary-fixed-dim": "#b8c3ff",
+                        "primary": "#0040df",
+                        "on-primary-fixed-variant": "#0035bd",
+                        "on-secondary-container": "#fffbff",
+                        "tertiary-fixed": "#acedff",
+                        "background": "#fbf8ff",
+                        "surface-container-low": "#f3f2ff",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max-width": "1200px",
+                        "section-padding": "80px",
+                        "base-unit": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Epilogue"],
+                        "headline-lg": ["Epilogue"],
+                        "headline-md": ["Epilogue"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<link href="./assets/css/styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-background dark:bg-on-background text-on-background dark:text-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container transition-colors duration-300">
+<!-- TopNavBar -->
+<nav class="bg-surface/90 dark:bg-on-background/90 backdrop-blur-md sticky top-0 z-50 w-full shadow-sm dark:shadow-none transition-colors duration-300">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-[1200px] mx-auto h-[80px]">
+<a class="font-headline-md text-headline-md font-extrabold text-on-surface dark:text-inverse-on-surface hover:opacity-80 transition-opacity" href="#hero">Ranndy Castro</a>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 active:scale-95 transition-all duration-300" href="#hero">Inicio</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 active:scale-95" href="#sobre-mi">Sobre Mí</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 active:scale-95" href="#proyectos">Proyectos</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 active:scale-95" href="#habilidades">Habilidades</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 active:scale-95" href="#contacto">Contacto</a>
+</div>
+<div class="hidden md:flex items-center gap-4">
+<button aria-label="Toggle Dark Mode" class="p-2 text-on-surface dark:text-inverse-on-surface hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-full transition-colors duration-300 flex items-center justify-center" onclick="toggleTheme()">
+<span class="material-symbols-outlined theme-icon">dark_mode</span>
+</button>
+<a class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-full hover:bg-primary/90 transition-colors duration-300 ambient-shadow-hover active:scale-95 items-center gap-2 inline-flex" href="#contacto">
+                    ¡Hablemos!
+                </a>
+</div>
+<!-- Mobile Menu Button & Theme Toggle -->
+<div class="flex items-center gap-2 md:hidden">
+<button aria-label="Toggle Dark Mode" class="p-2 text-on-surface dark:text-inverse-on-surface hover:bg-surface-container-low dark:hover:bg-inverse-surface rounded-full transition-colors duration-300 flex items-center justify-center" onclick="toggleTheme()">
+<span class="material-symbols-outlined theme-icon">dark_mode</span>
+</button>
+<button class="text-on-surface dark:text-inverse-on-surface p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="transition-colors duration-300">
+<!-- Hero Section -->
+<section class="py-section-padding md:py-[120px] px-margin-mobile md:px-gutter max-w-container-max-width mx-auto flex flex-col md:flex-row items-center gap-[64px]" id="hero">
+<div class="flex-1 flex flex-col items-start gap-6">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 dark:bg-primary/20 rounded-full text-primary dark:text-primary-fixed-dim font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-primary dark:bg-primary-fixed-dim animate-pulse"></span>
+                    Disponible para nuevos proyectos
+                </div>
+<h1 class="font-headline-xl text-headline-xl text-on-background dark:text-background">
+     Desarrollador Backend Java &amp; <span class="text-primary dark:text-primary-fixed-dim"> Estudiante de Ingeniería</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-surface-variant max-w-2xl">
+    Soy un profesional en formación técnica constante (CUN y SENA) con un enfoque claro: construir soluciones que funcionen. 
+    Vengo del sector de la ingeniería eléctrica, lo que me enseñó a mantener la calma bajo presión y a buscar soluciones técnicas reales antes que problemas.
+    Mi pasión está en el Backend (Java y SQL), donde disfruto dando vida a la lógica y la estructura que sostiene una aplicación. 
+    Aunque me defiendo bien en el desarrollo integral, mi fuerte es la persistencia en el código y la capacidad de aprender rápido de los expertos para aportar valor real desde el primer día.
+                </p>
+<div class="flex flex-wrap gap-4 mt-4">
+<a class="bg-primary dark:bg-primary-fixed text-on-primary dark:text-on-primary-fixed font-label-md text-label-md px-8 py-4 rounded-full hover:bg-primary/90 dark:hover:bg-primary-fixed/90 transition-all duration-300 ambient-shadow-hover active:scale-95 flex items-center gap-2" href="#proyectos">
+<span class="material-symbols-outlined" data-weight="fill">arrow_forward</span>
+                        Ver Proyectos
+                    </a>
+</div>
+<div class="flex gap-4 mt-6">
+<a aria-label="LinkedIn" class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors p-2" href="https://www.linkedin.com/in/ranndy-castro/" rel="noopener noreferrer" target="_blank">
+<svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a aria-label="GitHub" class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors p-2" href="https://github.com/TheCodeShort?tab=overview&from=2026-05-01&to=2026-05-07" rel="noopener noreferrer" target="_blank">
+<svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+</a>
+</div>
+</div>
+<div class="flex-1 relative w-full max-w-[500px] aspect-square rounded-full overflow-hidden bg-surface-container dark:bg-inverse-surface ambient-shadow">
+<img alt="Retrato profesional" class="w-full h-full object-cover" data-alt="A high-quality, modern professional portrait of a young male designer in a bright, minimalist studio setting. The lighting is soft and high-key, creating a clean light-mode aesthetic. He wears casual yet stylish attire, projecting a mix of technical expertise and creative energy. The background is a pure, spacious white to emphasize a contemporary, uncluttered vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFdpIFrXGWMsiVSo5AiezQhumkJr4pXvx-DC1UlSA6vuWM7JsdcRjxvZUHda0wBwdaJJMWT5Up21vsOCXhSZ3nAQyi_Sb0-oCia-ZifEEoCp42FC3GKRnTaJhUCP2U5r6EVTtVf6UiMyvdJjjesuwet5nwTFyHTg25-BROXEIXmtfJStM_LXbZhpNFT16jXrodXAspOjWtlYddETUoFMC5uX_-CJzPb11tpZ6IF-eZ8wLnn2mie7ZXbbt1hQc7nR8Of65B2qG2pjo"/>
+</div>
+</section>
+<!-- Sobre Mí Section -->
+<section class="py-section-padding px-margin-mobile md:px-gutter bg-surface-container-low dark:bg-inverse-surface/50 transition-colors duration-300" id="sobre-mi">
+<div class="max-w-container-max-width mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-on-background dark:text-background mb-12">Sobre Mí</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-[48px]">
+<div class="md:col-span-7 flex flex-col gap-6">
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-surface-variant">
+    Mi camino en la tecnología no empezó frente a una pantalla, sino en el sector de la ingeniería eléctrica. 
+    Durante más de 2 años, aprendí que en los sistemas complejos, la precisión y la calma lo son todo. 
+    Esa mentalidad de 'resolver o resolver' es la que hoy aplico al desarrollo de software, 
+    donde me enfoco en crear código robusto y soluciones que no solo cumplan requisitos, sino que sean estables.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+    Actualmente, estoy finalizando mi formación en Ingeniería de Sistemas (CUN) y Tecnología en Desarrollo de Software (SENA). 
+    Recientemente completé una formación intensiva de +400 horas en el programa Oracle Next Education, donde me especialicé en Backend con Java y Spring Boot. 
+    No busco solo escribir líneas de código; busco integrarme en equipos donde pueda aportar mi capacidad analítica y mi disciplina para construir software de calidad.
+                        </p>
+</div>
+<div class="md:col-span-5 bg-surface dark:bg-inverse-surface rounded-xl p-8 border border-outline-variant/30 dark:border-outline/30 ambient-shadow transition-colors duration-300">
+<h3 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface mb-6">Datos Clave</h3>
+<ul class="flex flex-col gap-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim mt-1">work</span>
+<div>
+<span class="block font-label-md text-label-md text-on-surface dark:text-inverse-on-surface">Experiencia</span>
+<span class="block font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Buscando primer rol en TI | +2 años en Ingeniería Eléctrica.</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim mt-1">school</span>
+<div>
+<span class="block font-label-md text-label-md text-on-surface dark:text-inverse-on-surface">Educación</span>
+<span class="block font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Ingeniería de Sistemas (En curso) | Tecnólogo ADSO (SENA).</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim mt-1">location_on</span>
+<div>
+<span class="block font-label-md text-label-md text-on-surface dark:text-inverse-on-surface">Ubicación</span>
+<span class="block font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Bogotá, Colombia (Disponible para Remoto)</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim mt-1">calendar_month</span>
+<div>
+<span class="block font-label-md text-label-md text-on-surface dark:text-inverse-on-surface">Disponibilidad</span>
+<span class="block font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Tiempo completo / Inmediata.</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Proyectos Section -->
+<section class="py-section-padding px-margin-mobile md:px-gutter max-w-container-max-width mx-auto" id="proyectos">
+<h2 class="font-headline-lg text-headline-lg text-on-background dark:text-background mb-12">Proyectos Destacados</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Project Card 1 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-outline-variant/30 dark:border-outline/30 overflow-hidden flex flex-col group transition-all duration-300 ambient-shadow-hover">
+<div class="h-[240px] bg-surface-container dark:bg-inverse-surface/80 overflow-hidden">
+<img alt="Dashboard Analytics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, modern analytics dashboard interface displayed on a laptop screen. The UI design features clean charts, light-mode minimal data visualizations, and generous whitespace. The setting is a professional, bright office environment, emphasizing a contemporary, data-driven workflow with a serene, high-contrast aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQNKsYv1k-Uw5uzr48ZyryltvP4-XCIHGPFo1VQFvurPsLzyT07sR3pVvRm2BeSWIl1oZIrvsXEftB_nJ4hssNixBQGNVKDY3PMV9pjwJ2cyntZ6Kj24jqlr5NHSgYjmHp3eF1zff_lLgbyQejgpBYr9Pt2xKjEDyoSzQmi7eQNKYaZjTPRXpgdQe_RdQtse6_JJrfa1gaxtD_2iyXaSSSdch-rc0_DgZU96BJBRe_fuIEAKpdbWk516iIcym2ILtBMHp0-6M7kf4"/>
+</div>
+<div class="p-6 flex flex-col flex-1 gap-4">
+<h3 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface">FinTech Dashboard</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant flex-1">
+                            Rediseño completo de la plataforma de análisis para inversores institucionales, simplificando la visualización de datos complejos y reduciendo el tiempo de navegación en un 40%.
+                        </p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="px-3 py-1 bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-fixed-dim font-label-md text-sm rounded-full">Figma</span>
+<span class="px-3 py-1 bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-secondary-fixed-dim font-label-md text-sm rounded-full">React</span>
+<span class="px-3 py-1 bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed-dim font-label-md text-sm rounded-full">D3.js</span>
+</div>
+<a class="inline-flex items-center gap-2 text-primary dark:text-primary-fixed-dim font-label-md text-label-md group/btn" href="#" onclick="console.log('Mostrando detalles del proyecto FinTech Dashboard...'); return false;">
+                            Ver Detalles 
+                            <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-outline-variant/30 dark:border-outline/30 overflow-hidden flex flex-col group transition-all duration-300 ambient-shadow-hover">
+<div class="h-[240px] bg-surface-container dark:bg-inverse-surface/80 overflow-hidden">
+<img alt="App Salud" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A close-up view of a modern smartphone displaying a health and wellness application interface. The design is minimalist, utilizing a clean white background with soft, rounded UI elements and subtle primary color accents. The image conveys a sense of calm, accessible technology in a bright, modern setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKTLASNZI1b7rqCR-N7A5RWPORSzIzD6zSuNjgp7d3mA-N9y1T4zgOEoeWQF0Q-jqt0RrB9doKSMCqTPVQdz_eXt85hKCq4UFBhf7V1PbclE9FOUwUADYYGpOtQwtMrcH7i3dBjIniTutx5VTf6IM5aUIoDjSURyp8cU0wo6cAhS-5qX6-SwQzU7QF6uJKIHmug06yZCxAr-u7BGfxC37qbSWanxMbJjuiyYR68Dq23Eyis0ZfmiDovluxHeFY3YdIPTdkJgQG8lE"/>
+</div>
+<div class="p-6 flex flex-col flex-1 gap-4">
+<h3 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface">VitalApp Mobile</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant flex-1">
+                            Aplicación móvil de seguimiento de hábitos saludables. Enfoque principal en la accesibilidad y micro-interacciones gratificantes para fomentar la retención de usuarios.
+                        </p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="px-3 py-1 bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-fixed-dim font-label-md text-sm rounded-full">UI/UX</span>
+<span class="px-3 py-1 bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-secondary-fixed-dim font-label-md text-sm rounded-full">Prototipado</span>
+<span class="px-3 py-1 bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed-dim font-label-md text-sm rounded-full">User Testing</span>
+</div>
+<a class="inline-flex items-center gap-2 text-primary dark:text-primary-fixed-dim font-label-md text-label-md group/btn" href="#" onclick="console.log('Mostrando detalles del proyecto VitalApp Mobile...'); return false;">
+                            Ver Detalles 
+                            <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl border border-outline-variant/30 dark:border-outline/30 overflow-hidden flex flex-col group transition-all duration-300 ambient-shadow-hover">
+<div class="h-[240px] bg-surface-container dark:bg-inverse-surface/80 overflow-hidden">
+<img alt="E-commerce" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A wide shot of a modern e-commerce website displayed on a sleek desktop monitor. The interface features a highly visual, minimalist layout with large product images and spacious typography. The overall aesthetic is high-contrast light mode, emphasizing professional, clean web design in a neat, contemporary workspace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPOo6KDpQR43U3R2jeHp7CReM2R0XKIxq9xs0usRGNLLlKshXnedE_dgwjxf2EjAhOQy9T810xqJgxwyF4dSp0j2L9VoznqbCfPAyHRQsDTTuSLbE9IJwLlWG5gx-d_Odaix-ka-cuOIdl-9A4X93xN2qB-Zdb6PHki6xowndD5M-RMWZxZcILsAfWTGY1ugu9f5vVcvduShW4EkHaPZ1a2yiwoG_lDeCQfjh3RmeW_oar7YsvYLDB_EFNrToR0yFepH5CaPyLcjw"/>
+</div>
+<div class="p-6 flex flex-col flex-1 gap-4">
+<h3 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface">Moda Minimal E-commerce</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant flex-1">
+                            Plataforma de comercio electrónico de alto rendimiento. Diseño centrado en la imagen del producto y un flujo de checkout optimizado sin fricciones.
+                        </p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="px-3 py-1 bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-fixed-dim font-label-md text-sm rounded-full">Web Design</span>
+<span class="px-3 py-1 bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-secondary-fixed-dim font-label-md text-sm rounded-full">Tailwind</span>
+<span class="px-3 py-1 bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed-dim font-label-md text-sm rounded-full">Shopify</span>
+</div>
+<a class="inline-flex items-center gap-2 text-primary dark:text-primary-fixed-dim font-label-md text-label-md group/btn" href="#" onclick="console.log('Mostrando detalles del proyecto Moda Minimal E-commerce...'); return false;">
+                            Ver Detalles 
+                            <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Habilidades Section -->
+<section class="py-section-padding px-margin-mobile md:px-gutter bg-surface-container-low dark:bg-inverse-surface/50 transition-colors duration-300" id="habilidades">
+<div class="max-w-container-max-width mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-on-background dark:text-background mb-12 text-center">Habilidades Técnicas y Herramientas</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Category 1 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl p-8 border border-outline-variant/30 dark:border-outline/30 ambient-shadow text-center flex flex-col items-center transition-colors duration-300">
+<span class="material-symbols-outlined text-[40px] text-primary dark:text-primary-fixed-dim mb-4">design_services</span>
+<h3 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface mb-6">Soporte y Arquitectura</h3>
+<div class="flex flex-wrap justify-center gap-3">
+<span class="px-4 py-2 bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-fixed-dim font-label-md text-label-md rounded-lg">Mantenimiento Preventivo (Hardware y Software)</span>
+<span class="px-4 py-2 bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-fixed-dim font-label-md text-label-md rounded-lg">Arquitectura de Computadores (Ensamble y diagnóstico)</span>
+<span class="px-4 py-2 bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-fixed-dim font-label-md text-label-md rounded-lg">Redes y Conectividad (Configuración y cableado estructurado)</span>
+<span class="px-4 py-2 bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-fixed-dim font-label-md text-label-md rounded-lg">Sistemas Operativos (Instalación y soporte)</span>
+<span class="px-4 py-2 bg-primary/10 dark:bg-primary/20 text-primary dark:text-primary-fixed-dim font-label-md text-label-md rounded-lg">Seguridad Informática (Bases fundamentales)</span>
+</div>
+</div>
+<!-- Category 2 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl p-8 border border-outline-variant/30 dark:border-outline/30 ambient-shadow text-center flex flex-col items-center transition-colors duration-300">
+<span class="material-symbols-outlined text-[40px] text-secondary dark:text-secondary-fixed-dim mb-4">terminal</span>
+<h3 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface mb-6">Backend & Datos</h3>
+<div class="flex flex-wrap justify-center gap-3">
+<span class="px-4 py-2 bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-secondary-fixed-dim font-label-md text-label-md rounded-lg">Java SE (Programación Orientada a Objetos - POO)</span>
+<span class="px-4 py-2 bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-secondary-fixed-dim font-label-md text-label-md rounded-lg">Spring Boot 3 (Creación de APIs REST)</span>
+<span class="px-4 py-2 bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-secondary-fixed-dim font-label-md text-label-md rounded-lg">Bases de Datos SQL (MySQL / Consultas avanzadas)</span>
+<span class="px-4 py-2 bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-secondary-fixed-dim font-label-md text-label-md rounded-lg">Control de Versiones (Git y GitHub)</span>
+<span class="px-4 py-2 bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-secondary-fixed-dim font-label-md text-label-md rounded-lg">JavaScript (Bases para integración)</span>
+</div>
+</div>
+<!-- Category 3 -->
+<div class="bg-surface dark:bg-inverse-surface rounded-xl p-8 border border-outline-variant/30 dark:border-outline/30 ambient-shadow text-center flex flex-col items-center transition-colors duration-300">
+<span class="material-symbols-outlined text-[40px] text-tertiary dark:text-tertiary-fixed-dim mb-4">psychology</span>
+<h3 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface mb-6">Soft Skills</h3>
+<div class="flex flex-wrap justify-center gap-3">
+<span class="px-4 py-2 bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed-dim font-label-md text-label-md rounded-lg">Ingeniería de Requisitos (Identificación de necesidades del cliente)</span>
+<span class="px-4 py-2 bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed-dim font-label-md text-label-md rounded-lg">Metodologías Ágiles (Scrum / Trabajo en equipo)</span>
+<span class="px-4 py-2 bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed-dim font-label-md text-label-md rounded-lg">Modelado de Procesos (Diagramas y documentación técnica)</span>
+<span class="px-4 py-2 bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed-dim font-label-md text-label-md rounded-lg">Resolución de Problemas (Enfoque analítico bajo presión)</span>
+<span class="px-4 py-2 bg-tertiary/10 dark:bg-tertiary/20 text-tertiary dark:text-tertiary-fixed-dim font-label-md text-label-md rounded-lg">Aprendizaje Autónomo (Capacidad de actualización constante)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contacto Section -->
+<section class="py-section-padding px-margin-mobile md:px-gutter max-w-[800px] mx-auto text-center" id="contacto">
+<h2 class="font-headline-lg text-headline-lg text-on-background dark:text-background mb-4">¿Buscas un nuevo talento para tu equipo?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant dark:text-surface-variant mb-12">
+    Estoy en busca de mi primera oportunidad en el sector TI. Si crees que mi perfil 
+    encaja con tu equipo o simplemente quieres charlar sobre backend, escríbeme a 
+    <a class="text-primary dark:text-primary-fixed-dim hover:underline font-label-md" href="mailto:hola@expertport.com">hola@expertport.com</a> o utiliza el formulario a continuación.
+            </p>
+<form action="https://formspree.io/f/xykodldz" class="bg-surface dark:bg-inverse-surface p-8 rounded-xl border border-outline-variant/30 dark:border-outline/30 ambient-shadow text-left flex flex-col gap-6 transition-colors duration-300" id="contactForm" method="POST" onsubmit="handleContactForm(event)">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface dark:text-inverse-on-surface" for="name">Nombre</label>
+<input class="px-4 py-3 rounded-lg border border-outline-variant dark:border-outline/50 bg-surface dark:bg-on-background text-on-surface dark:text-inverse-on-surface font-body-md focus:outline-none focus:border-primary dark:focus:border-primary-fixed focus:ring-1 focus:ring-primary dark:focus:ring-primary-fixed transition-colors" id="name" name="name" placeholder="Tu nombre" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface dark:text-inverse-on-surface" for="email">Email</label>
+<input class="px-4 py-3 rounded-lg border border-outline-variant dark:border-outline/50 bg-surface dark:bg-on-background text-on-surface dark:text-inverse-on-surface font-body-md focus:outline-none focus:border-primary dark:focus:border-primary-fixed focus:ring-1 focus:ring-primary dark:focus:ring-primary-fixed transition-colors" id="email" name="email" placeholder="tu@email.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface dark:text-inverse-on-surface" for="message">Mensaje</label>
+<textarea class="px-4 py-3 rounded-lg border border-outline-variant dark:border-outline/50 bg-surface dark:bg-on-background text-on-surface dark:text-inverse-on-surface font-body-md focus:outline-none focus:border-primary dark:focus:border-primary-fixed focus:ring-1 focus:ring-primary dark:focus:ring-primary-fixed transition-colors resize-none" id="message" name="message" placeholder="Cuéntame sobre tu proyecto..." rows="4"></textarea>
+</div>
+<button class="bg-primary dark:bg-primary-fixed text-on-primary dark:text-on-primary-fixed font-label-md text-label-md px-8 py-4 rounded-lg hover:bg-primary/90 dark:hover:bg-primary-fixed/90 transition-all duration-300 ambient-shadow-hover active:scale-95 mt-2 self-start md:self-center w-full md:w-auto" type="submit">
+                    Enviar Mensaje
+                </button>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant/30 dark:border-outline/30 full-width py-section-padding transition-colors duration-300">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-[1200px] mx-auto px-gutter gap-base-unit">
+<div class="font-headline-md text-headline-md font-bold text-on-surface dark:text-inverse-on-surface">Ranndy Castro</div>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 hover:opacity-80" href="#hero">Privacidad</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 hover:opacity-80" href="https://www.linkedin.com/in/ranndy-castro/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 hover:opacity-80" href="https://github.com/TheCodeShort" rel="noopener noreferrer" target="_blank">GitHub</a>
+<!--<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-300 hover:opacity-80" href="https://instagram.com" rel="noopener noreferrer" target="_blank">Instagram</a>-->
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant mt-4 md:mt-0">
+                © 2026 Ranndy Castro. Todos los derechos reservados.
+            </div>
+</div>
+</footer>
+<script defer src="./assets/js/scripts.js"></script>
+</body></html>
